@@ -1,0 +1,20 @@
+{
+    "targetProjectName": "TaintTest",    
+    "targetProjectDirectory": "D:/11study/ArkDroidBench/Anonymous/AnonymousClass1",
+
+    "logPath": "out/ArkAnalyzer.log",
+    "logLevel": "INFO",
+    
+    "sdks": [
+    {
+      "name": "ohosSdk",
+      "path": "./sdk/default/openharmony/ets",
+      "moduleName": ""
+    },
+    {
+      "name": "hmsSdk",
+      "path": "./sdk/default/hms/ets",
+      "moduleName": ""
+    }
+  ]
+}

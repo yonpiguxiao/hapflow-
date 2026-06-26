@@ -1,0 +1,16 @@
+Error: ENOENT: no such file or directory, scandir 'D:\home\haonan\hdd\Data\OHApps250220'
+    at Object.readdirSync (node:fs:1569:26)
+    at listFilesInDirectorySync (D:\code\hapflow_artifact\hapflow\tests\BatchTest.ts:57:22)
+    at batchTest (D:\code\hapflow_artifact\hapflow\tests\BatchTest.ts:29:5)
+    at Object.<anonymous> (D:\code\hapflow_artifact\hapflow\tests\BatchTest.ts:53:1)
+    at Module._compile (node:internal/modules/cjs/loader:1812:14)
+    at Module.m._compile (D:\code\hapflow_artifact\hapflow\node_modules\ts-node\src\index.ts:1618:23)
+    at node:internal/modules/cjs/loader:1943:10
+    at Object.require.extensions.<computed> [as .ts] (D:\code\hapflow_artifact\hapflow\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'D:\\home\\haonan\\hdd\\Data\\OHApps250220'
+}

@@ -1,0 +1,204 @@
+Found 165 app sample projects under ../datasets/app_samples
+../datasets/app_samples/Account/AppAccountManager , loc=2160 , flows=0 , ok , 40.91s , rssDelta=117.37MB
+../datasets/app_samples/Account/DistributeAccount , loc=593 , flows=0 , ok , 8.69s , rssDelta=78.90MB
+../datasets/app_samples/AppSample/Chat , loc=2748 , flows=0 , ok , 11.49s , rssDelta=97.21MB
+../datasets/app_samples/AppSample/Shopping , loc=4421 , flows=0 , ok , 12.36s , rssDelta=108.10MB
+../datasets/app_samples/Basic/Container , loc=691 , flows=0 , ok , 8.01s , rssDelta=80.61MB
+source: [object Object]
+sink: [object Object], %4 = staticinvoke <@ohosSdk/api/@ohos.fileio.d.ts: %dflt.write(number, ArrayBuffer|string, @ohosSdk/api/@ohos.fileio.d.ts: %AC6)>(fd, arrayBuffer)
+../datasets/app_samples/Basic/Screenshot , loc=598 , flows=1 , ok , 8.46s , rssDelta=78.93MB
+source: [object Object]
+sink: [object Object], staticinvoke <@ohosSdk/api/@internal/full/global.d.ts: console.[static]log(string, any[])>(%20)
+../datasets/app_samples/Communication/RPC , loc=626 , flows=1 , ok , 6.78s , rssDelta=-41.65MB
+source: [object Object]
+sink: [object Object], staticinvoke <@ohosSdk/api/@internal/full/global.d.ts: console.[static]info(string, any[])>(%5)
+../datasets/app_samples/Communication/Wlan , loc=1165 , flows=1 , ok , 7.25s , rssDelta=13.90MB
+../datasets/app_samples/CompleteApps/FlipClock , loc=1626 , flows=0 , ok , 6.78s , rssDelta=12.32MB
+../datasets/app_samples/CompleteApps/KikaInput , loc=2483 , flows=0 , ok , 7.13s , rssDelta=13.26MB
+../datasets/app_samples/DFX/Debug , loc=915 , flows=0 , ok , 6.30s , rssDelta=11.92MB
+../datasets/app_samples/DFX/FaultLogger , loc=618 , flows=0 , ok , 8.03s , rssDelta=12.47MB
+../datasets/app_samples/DFX/JsDotTest , loc=252 , flows=0 , ok , 8.11s , rssDelta=22.68MB
+../datasets/app_samples/DFX/Logger , loc=654 , flows=0 , ok , 8.42s , rssDelta=75.73MB
+../datasets/app_samples/ETSUI/ArkUIAnimation , loc=495 , flows=0 , ok , 8.47s , rssDelta=83.73MB
+../datasets/app_samples/ETSUI/BringApp , loc=555 , flows=0 , ok , 8.59s , rssDelta=77.68MB
+../datasets/app_samples/ETSUI/BuildCommonView , loc=256 , flows=0 , ok , 7.40s , rssDelta=78.67MB
+../datasets/app_samples/ETSUI/Canvas , loc=1017 , flows=0 , ok , 8.85s , rssDelta=-62.55MB
+../datasets/app_samples/ETSUI/Component , loc=7676 , flows=0 , ok , 16.30s , rssDelta=15.95MB
+../datasets/app_samples/ETSUI/CustomComponent , loc=1558 , flows=0 , ok , 8.43s , rssDelta=12.44MB
+../datasets/app_samples/ETSUI/DefiningPageLayoutAndConnection , loc=584 , flows=0 , ok , 8.31s , rssDelta=13.18MB
+../datasets/app_samples/ETSUI/Drag , loc=487 , flows=0 , ok , 7.85s , rssDelta=11.41MB
+../datasets/app_samples/ETSUI/Gallery , loc=24188 , flows=0 , ok , 113.82s , rssDelta=28.43MB
+../datasets/app_samples/ETSUI/Game2048 , loc=691 , flows=0 , ok , 8.71s , rssDelta=14.80MB
+../datasets/app_samples/ETSUI/Lottie , loc=1242 , flows=0 , ok , 7.30s , rssDelta=12.20MB
+../datasets/app_samples/ETSUI/MediaQuery , loc=607 , flows=0 , ok , 5.74s , rssDelta=18.37MB
+../datasets/app_samples/ETSUI/MouseEvent , loc=698 , flows=0 , ok , 7.11s , rssDelta=81.75MB
+../datasets/app_samples/ETSUI/PatternLock , loc=723 , flows=0 , ok , 9.37s , rssDelta=-83.07MB
+../datasets/app_samples/ETSUI/Process , loc=467 , flows=0 , ok , 8.32s , rssDelta=13.46MB
+source: [object Object]
+sink: [object Object], %4 = staticinvoke <@ohosSdk/api/@ohos.fileio.d.ts: %dflt.write(number, ArrayBuffer|string, @ohosSdk/api/@ohos.fileio.d.ts: %AC6)>(fd, arrayBuffer)
+../datasets/app_samples/ETSUI/QRCode , loc=888 , flows=1 , ok , 8.93s , rssDelta=11.80MB
+../datasets/app_samples/ETSUI/Search , loc=437 , flows=0 , ok , 8.74s , rssDelta=13.10MB
+../datasets/app_samples/ETSUI/TransitionAnimation , loc=1112 , flows=0 , ok , 9.32s , rssDelta=12.20MB
+../datasets/app_samples/ETSUI/UpgradePopup , loc=1143 , flows=0 , ok , 9.13s , rssDelta=12.20MB
+../datasets/app_samples/ETSUI/Web , loc=945 , flows=0 , ok , 8.82s , rssDelta=10.77MB
+../datasets/app_samples/ETSUI/XComponent , loc=483 , flows=0 , ok , 8.51s , rssDelta=12.41MB
+../datasets/app_samples/EngineeringCapability/Npm , loc=1089 , flows=0 , ok , 9.08s , rssDelta=12.24MB
+../datasets/app_samples/FileManager/FileIo , loc=407 , flows=0 , ok , 8.02s , rssDelta=13.05MB
+../datasets/app_samples/Graphics/JsWebGL , loc=825 , flows=0 , ok , 7.96s , rssDelta=13.22MB
+../datasets/app_samples/Graphics/Window , loc=384 , flows=0 , ok , 7.77s , rssDelta=12.27MB
+../datasets/app_samples/MultiDeviceAppDev/AdaptiveCapabilities , loc=2035 , flows=0 , ok , 10.16s , rssDelta=-135.06MB
+../datasets/app_samples/MultiDeviceAppDev/JsAdaptiveCapabilities , loc=952 , flows=0 , ok , 8.90s , rssDelta=14.23MB
+source: [object Object]
+sink: [object Object], staticinvoke <@ohosSdk/api/@internal/full/global.d.ts: console.[static]info(string, any[])>(%2)
+../datasets/app_samples/Native/NativeAPI , loc=611 , flows=1 , ok , 7.56s , rssDelta=10.28MB
+../datasets/app_samples/Network/Http , loc=743 , flows=0 , ok , 6.74s , rssDelta=12.24MB
+../datasets/app_samples/Network/Socket , loc=1063 , flows=0 , ok , 9.85s , rssDelta=12.22MB
+../datasets/app_samples/Network/UploadDownload , loc=885 , flows=0 , ok , 9.79s , rssDelta=12.21MB
+../datasets/app_samples/Network/WebSocket , loc=807 , flows=0 , ok , 8.88s , rssDelta=11.46MB
+../datasets/app_samples/Notification/AlarmClock , loc=592 , flows=0 , ok , 8.63s , rssDelta=12.32MB
+source: [object Object]
+sink: [object Object], staticinvoke <@ohosSdk/api/@internal/full/global.d.ts: console.[static]info(string, any[])>(%6)
+../datasets/app_samples/Notification/CommonEvent , loc=551 , flows=1 , ok , 8.40s , rssDelta=12.36MB
+../datasets/app_samples/Notification/Emitter , loc=576 , flows=0 , ok , 8.79s , rssDelta=12.78MB
+../datasets/app_samples/Notification/Notification , loc=528 , flows=0 , ok , 7.88s , rssDelta=12.30MB
+../datasets/app_samples/PackageManagement/ZipLib , loc=678 , flows=0 , ok , 8.13s , rssDelta=12.37MB
+source: [object Object]
+sink: [object Object], %89 = instanceinvoke %88.<@ohosSdk/api/@ohos.data.preferences.d.ts: preferences.Preferences.put(string, @ohosSdk/api/@ohos.data.preferences.d.ts: preferences.%dflt.[static]%dflt()#ValueType)>('shenzhen', %87)
+source: [object Object]
+sink: [object Object], %105 = instanceinvoke %104.<@ohosSdk/api/@ohos.data.preferences.d.ts: preferences.Preferences.put(string, @ohosSdk/api/@ohos.data.preferences.d.ts: preferences.%dflt.[static]%dflt()#ValueType)>('shenzhen', %103)
+source: [object Object]
+sink: [object Object], %78 = instanceinvoke %77.<@ohosSdk/api/@ohos.data.preferences.d.ts: preferences.Preferences.put(string, @ohosSdk/api/@ohos.data.preferences.d.ts: preferences.%dflt.[static]%dflt()#ValueType)>('dongguan', %76)
+source: [object Object]
+sink: [object Object], %110 = instanceinvoke %109.<@ohosSdk/api/@ohos.data.preferences.d.ts: preferences.Preferences.put(string, @ohosSdk/api/@ohos.data.preferences.d.ts: preferences.%dflt.[static]%dflt()#ValueType)>('dongguan', %108)
+../datasets/app_samples/Preset/AirQuality , loc=1140 , flows=4 , ok , 11.62s , rssDelta=12.84MB
+../datasets/app_samples/Preset/Clock , loc=520 , flows=0 , ok , 8.56s , rssDelta=-137.84MB
+../datasets/app_samples/Preset/DistributeCalc , loc=1340 , flows=0 , ok , 8.85s , rssDelta=12.34MB
+../datasets/app_samples/Preset/DistributedMusicPlayer , loc=1446 , flows=0 , ok , 8.50s , rssDelta=12.20MB
+../datasets/app_samples/Preset/FlashLight , loc=238 , flows=0 , ok , 7.55s , rssDelta=8.73MB
+../datasets/app_samples/ResourcesSchedule/BackgroundTaskManager , loc=433 , flows=0 , ok , 6.34s , rssDelta=14.71MB
+../datasets/app_samples/ResourcesSchedule/Flybird , loc=1502 , flows=0 , ok , 8.29s , rssDelta=12.29MB
+../datasets/app_samples/Safety/AbilityAccessCtrl , loc=750 , flows=0 , ok , 8.36s , rssDelta=12.22MB
+../datasets/app_samples/Safety/Cipher , loc=790 , flows=0 , ok , 8.18s , rssDelta=12.30MB
+../datasets/app_samples/Telephony/Call , loc=412 , flows=0 , ok , 7.81s , rssDelta=12.20MB
+source: [object Object]
+sink: [object Object], staticinvoke <@ohosSdk/api/@ohos.fileio.d.ts: %dflt.writeSync(number, ArrayBuffer|string, @ohosSdk/api/@ohos.fileio.d.ts: %AC8)>(fd, %9)
+source: [object Object]
+sink: [object Object], staticinvoke <@ohosSdk/api/@ohos.fileio.d.ts: %dflt.writeSync(number, ArrayBuffer|string, @ohosSdk/api/@ohos.fileio.d.ts: %AC8)>(fd, %9)
+../datasets/app_samples/Telephony/Contact , loc=2212 , flows=2 , ok , 9.86s , rssDelta=13.32MB
+source: [object Object]
+sink: [object Object], staticinvoke <@ohosSdk/api/@ohos.hilog.d.ts: hilog.%dflt.info(number, string, string, any[])>(%0, %1, %2, args)
+../datasets/app_samples/Telephony/Message , loc=1309 , flows=1 , ok , 7.41s , rssDelta=12.20MB
+../datasets/app_samples/Telephony/MobileNetwork , loc=783 , flows=0 , ok , 8.03s , rssDelta=12.20MB
+../datasets/app_samples/Telephony/Observer , loc=1373 , flows=0 , ok , 8.30s , rssDelta=12.52MB
+source: [object Object]
+sink: [object Object], staticinvoke <@ohosSdk/api/@ohos.hilog.d.ts: hilog.%dflt.info(number, string, string, any[])>(%0, %1, %2, args)
+../datasets/app_samples/Telephony/RadioTech , loc=621 , flows=1 , ok , 9.14s , rssDelta=-144.77MB
+../datasets/app_samples/Telephony/SimManager , loc=1088 , flows=0 , ok , 8.44s , rssDelta=12.20MB
+../datasets/app_samples/UI/AtomicLayout , loc=305 , flows=0 , ok , 7.95s , rssDelta=12.34MB
+../datasets/app_samples/UI/Badge , loc=241 , flows=0 , ok , 7.96s , rssDelta=12.20MB
+../datasets/app_samples/UI/International , loc=236 , flows=0 , ok , 8.01s , rssDelta=15.07MB
+../datasets/app_samples/UI/JSComponments , loc=360 , flows=0 , ok , 7.89s , rssDelta=9.33MB
+../datasets/app_samples/UI/JSMenu , loc=445 , flows=0 , ok , 8.25s , rssDelta=15.07MB
+../datasets/app_samples/UI/JSUICustomComponent , loc=378 , flows=0 , ok , 8.05s , rssDelta=9.33MB
+../datasets/app_samples/UI/JsAdaptivePortalList , loc=390 , flows=0 , ok , 8.58s , rssDelta=15.07MB
+../datasets/app_samples/UI/JsAdaptivePortalPage , loc=252 , flows=0 , ok , 8.21s , rssDelta=9.33MB
+../datasets/app_samples/UI/JsAdaptiveServiceWidget , loc=841 , flows=0 , ok , 8.49s , rssDelta=12.20MB
+../datasets/app_samples/UI/JsAnimation , loc=292 , flows=0 , ok , 9.63s , rssDelta=15.07MB
+../datasets/app_samples/UI/JsAnimationStyle , loc=694 , flows=0 , ok , 8.81s , rssDelta=-140.22MB
+../datasets/app_samples/UI/JsAnimator , loc=353 , flows=0 , ok , 5.41s , rssDelta=15.38MB
+../datasets/app_samples/UI/JsBasicComponents , loc=394 , flows=0 , ok , 7.53s , rssDelta=9.93MB
+../datasets/app_samples/UI/JsBrightness , loc=219 , flows=0 , ok , 8.56s , rssDelta=12.20MB
+../datasets/app_samples/UI/JsCanvas , loc=339 , flows=0 , ok , 8.26s , rssDelta=15.07MB
+../datasets/app_samples/UI/JsDevice , loc=568 , flows=0 , ok , 8.22s , rssDelta=9.33MB
+../datasets/app_samples/UI/JsDialog , loc=266 , flows=0 , ok , 8.41s , rssDelta=15.38MB
+../datasets/app_samples/UI/JsFA , loc=234 , flows=0 , ok , 8.35s , rssDelta=9.33MB
+../datasets/app_samples/UI/JsGallery , loc=435 , flows=0 , ok , 8.18s , rssDelta=12.20MB
+../datasets/app_samples/UI/JsGrid , loc=233 , flows=0 , ok , 7.95s , rssDelta=14.84MB
+../datasets/app_samples/UI/JsImage , loc=271 , flows=0 , ok , 7.57s , rssDelta=9.56MB
+../datasets/app_samples/UI/JsList , loc=339 , flows=0 , ok , 7.87s , rssDelta=-119.98MB
+../datasets/app_samples/UI/JsPanel , loc=326 , flows=0 , ok , 7.62s , rssDelta=9.62MB
+../datasets/app_samples/UI/JsRouter , loc=283 , flows=0 , ok , 7.67s , rssDelta=14.50MB
+../datasets/app_samples/UI/JsShopping , loc=3074 , flows=0 , ok , 8.67s , rssDelta=10.50MB
+../datasets/app_samples/UI/JsSvg , loc=339 , flows=0 , ok , 7.49s , rssDelta=11.95MB
+../datasets/app_samples/UI/JsTimer , loc=327 , flows=0 , ok , 7.53s , rssDelta=15.07MB
+../datasets/app_samples/UI/JsUserRegistration , loc=361 , flows=0 , ok , 7.54s , rssDelta=9.33MB
+../datasets/app_samples/UI/Picker , loc=261 , flows=0 , ok , 7.33s , rssDelta=15.07MB
+../datasets/app_samples/UI/Popup , loc=229 , flows=0 , ok , 7.44s , rssDelta=9.33MB
+../datasets/app_samples/UI/RefreshContainer , loc=230 , flows=0 , ok , 7.43s , rssDelta=15.38MB
+../datasets/app_samples/UI/Slider , loc=246 , flows=0 , ok , 7.53s , rssDelta=9.33MB
+../datasets/app_samples/UI/Stack , loc=191 , flows=0 , ok , 6.31s , rssDelta=15.07MB
+../datasets/app_samples/UI/StepNavigator , loc=281 , flows=0 , ok , 6.76s , rssDelta=-137.38MB
+../datasets/app_samples/UI/Swiper , loc=228 , flows=0 , ok , 8.06s , rssDelta=15.38MB
+../datasets/app_samples/UI/Tabs , loc=259 , flows=0 , ok , 8.05s , rssDelta=9.33MB
+../datasets/app_samples/UI/Toolbar , loc=338 , flows=0 , ok , 8.28s , rssDelta=12.20MB
+../datasets/app_samples/UI/chart , loc=500 , flows=0 , ok , 8.19s , rssDelta=15.07MB
+../datasets/app_samples/Util/UtilBase64Codec , loc=347 , flows=0 , ok , 7.61s , rssDelta=9.33MB
+../datasets/app_samples/Util/UtilLruBuffer , loc=604 , flows=0 , ok , 7.87s , rssDelta=12.20MB
+../datasets/app_samples/Util/UtilRationalNumber , loc=529 , flows=0 , ok , 7.37s , rssDelta=12.20MB
+../datasets/app_samples/Util/UtilScope , loc=999 , flows=0 , ok , 5.46s , rssDelta=12.20MB
+../datasets/app_samples/Util/UtilStringCodec , loc=447 , flows=0 , ok , 5.68s , rssDelta=12.20MB
+../datasets/app_samples/Util/UtilTypeCheck , loc=419 , flows=0 , ok , 6.60s , rssDelta=12.20MB
+../datasets/app_samples/Util/UtilUrlString , loc=427 , flows=0 , ok , 5.33s , rssDelta=-122.30MB
+../datasets/app_samples/Util/XmlTextConvert , loc=482 , flows=0 , ok , 5.46s , rssDelta=12.20MB
+../datasets/app_samples/ability/DMS , loc=1045 , flows=0 , ok , 5.51s , rssDelta=13.08MB
+../datasets/app_samples/ability/DataAbility , loc=906 , flows=0 , ok , 7.26s , rssDelta=11.51MB
+../datasets/app_samples/ability/DistributedGraffiti , loc=637 , flows=0 , ok , 7.50s , rssDelta=12.50MB
+../datasets/app_samples/ability/FormAbility , loc=592 , flows=0 , ok , 5.71s , rssDelta=12.38MB
+../datasets/app_samples/ability/FormExtAbility , loc=656 , flows=0 , ok , 7.95s , rssDelta=12.21MB
+../datasets/app_samples/ability/FormLauncher , loc=355 , flows=0 , ok , 5.84s , rssDelta=12.22MB
+../datasets/app_samples/ability/GalleryForm , loc=1107 , flows=0 , ok , 7.68s , rssDelta=12.20MB
+../datasets/app_samples/ability/JsDistributedMusicPlayer , loc=1147 , flows=0 , ok , 5.95s , rssDelta=10.75MB
+../datasets/app_samples/ability/Launcher , loc=3535 , flows=0 , ok , 7.22s , rssDelta=13.32MB
+../datasets/app_samples/ability/MissionManager , loc=680 , flows=0 , ok , 5.72s , rssDelta=12.25MB
+../datasets/app_samples/ability/ServiceAbility , loc=591 , flows=0 , ok , 5.41s , rssDelta=12.20MB
+../datasets/app_samples/ability/ServiceExtAbility , loc=1094 , flows=0 , ok , 5.47s , rssDelta=12.22MB
+../datasets/app_samples/ability/StageCallAbility , loc=825 , flows=0 , ok , 6.12s , rssDelta=-154.02MB
+../datasets/app_samples/common/AirQuality , loc=325 , flows=0 , ok , 7.50s , rssDelta=12.20MB
+../datasets/app_samples/common/Clock , loc=223 , flows=0 , ok , 6.11s , rssDelta=15.13MB
+../datasets/app_samples/common/DistributeCalc , loc=1003 , flows=0 , ok , 5.30s , rssDelta=9.33MB
+../datasets/app_samples/common/ECG , loc=395 , flows=0 , ok , 4.90s , rssDelta=15.07MB
+../datasets/app_samples/common/Flashlight , loc=252 , flows=0 , ok , 6.49s , rssDelta=9.33MB
+../datasets/app_samples/common/International , loc=1885 , flows=0 , ok , 9.57s , rssDelta=12.20MB
+../datasets/app_samples/common/JsHelloWorld , loc=256 , flows=0 , ok , 8.36s , rssDelta=12.20MB
+../datasets/app_samples/common/Notification , loc=664 , flows=0 , ok , 8.13s , rssDelta=12.20MB
+../datasets/app_samples/common/PowerManager , loc=418 , flows=0 , ok , 7.70s , rssDelta=12.20MB
+../datasets/app_samples/common/ResourceManager , loc=501 , flows=0 , ok , 8.23s , rssDelta=-109.79MB
+../datasets/app_samples/common/Runninglock , loc=475 , flows=0 , ok , 8.53s , rssDelta=12.20MB
+../datasets/app_samples/data/DDMQuery , loc=578 , flows=0 , ok , 8.02s , rssDelta=12.20MB
+../datasets/app_samples/data/DistributedDataGobang , loc=1341 , flows=0 , ok , 5.50s , rssDelta=11.97MB
+../datasets/app_samples/data/DistributedNote , loc=1243 , flows=0 , ok , 6.53s , rssDelta=12.29MB
+../datasets/app_samples/data/DistributedObjectDms , loc=1673 , flows=0 , ok , 9.13s , rssDelta=12.33MB
+../datasets/app_samples/data/DistributedRdb , loc=2119 , flows=0 , ok , 8.74s , rssDelta=11.06MB
+source: [object Object]
+sink: [object Object], staticinvoke <@ohosSdk/api/@internal/full/global.d.ts: console.[static]info(string, any[])>(%2)
+../datasets/app_samples/data/Kvstore , loc=1062 , flows=1 , ok , 7.84s , rssDelta=11.88MB
+../datasets/app_samples/data/LiteStorage , loc=604 , flows=0 , ok , 8.03s , rssDelta=13.13MB
+../datasets/app_samples/data/Preferences , loc=509 , flows=0 , ok , 7.47s , rssDelta=12.23MB
+../datasets/app_samples/device/Bluetooth , loc=906 , flows=0 , ok , 7.83s , rssDelta=12.21MB
+../datasets/app_samples/device/Browser , loc=938 , flows=0 , ok , 8.02s , rssDelta=12.20MB
+../datasets/app_samples/device/DeviceManager , loc=626 , flows=0 , ok , 7.46s , rssDelta=12.23MB
+../datasets/app_samples/device/DeviceUsageStatistics , loc=812 , flows=0 , ok , 5.59s , rssDelta=-145.99MB
+../datasets/app_samples/device/Location , loc=1134 , flows=0 , ok , 7.48s , rssDelta=10.11MB
+../datasets/app_samples/device/Screen , loc=707 , flows=0 , ok , 5.71s , rssDelta=13.84MB
+source: [object Object]
+sink: [object Object], staticinvoke <@ohosSdk/api/@internal/full/global.d.ts: console.[static]info(string, any[])>(%4)
+../datasets/app_samples/device/Sensor , loc=253 , flows=1 , ok , 6.52s , rssDelta=14.14MB
+../datasets/app_samples/device/USBManager , loc=826 , flows=0 , ok , 7.31s , rssDelta=12.27MB
+../datasets/app_samples/device/Vibrator , loc=656 , flows=0 , ok , 8.15s , rssDelta=12.81MB
+source: [object Object]
+sink: [object Object], staticinvoke <@ohosSdk/api/@internal/full/global.d.ts: console.[static]info(string, any[])>(%2)
+../datasets/app_samples/media/GamePuzzle , loc=923 , flows=1 , ok , 8.84s , rssDelta=12.20MB
+../datasets/app_samples/media/Image , loc=1064 , flows=0 , ok , 8.87s , rssDelta=11.30MB
+../datasets/app_samples/media/JSRecorder , loc=973 , flows=0 , ok , 8.97s , rssDelta=15.38MB
+../datasets/app_samples/media/JsAudioPlayer , loc=572 , flows=0 , ok , 10.13s , rssDelta=9.02MB
+../datasets/app_samples/media/JsVideo , loc=288 , flows=0 , ok , 7.91s , rssDelta=13.12MB
+source: [object Object]
+sink: [object Object], %19 = staticinvoke <@ohosSdk/api/@ohos.fileio.d.ts: %dflt.write(number, ArrayBuffer|string, @ohosSdk/api/@ohos.fileio.d.ts: %AC6)>(%18, buffer)
+../datasets/app_samples/media/MultiMedia , loc=1979 , flows=1 , ok , 6.83s , rssDelta=12.20MB
+../datasets/app_samples/media/Recorder , loc=1902 , flows=0 , ok , 8.74s , rssDelta=-137.20MB
+source: [object Object]
+sink: [object Object], %19 = staticinvoke <@ohosSdk/api/@ohos.fileio.d.ts: %dflt.write(number, ArrayBuffer|string, @ohosSdk/api/@ohos.fileio.d.ts: %AC6)>(%18, buffer)
+../datasets/app_samples/media/Scan , loc=1306 , flows=1 , ok , 6.32s , rssDelta=15.11MB
+../datasets/app_samples/media/VideoPlayer , loc=1358 , flows=0 , ok , 8.18s , rssDelta=11.79MB
+../datasets/app_samples/media/VideoShow , loc=1581 , flows=0 , ok , 9.64s , rssDelta=-26.32MB
+../datasets/app_samples/thread/JsWorker , loc=302 , flows=0 , ok , 6.17s , rssDelta=12.21MB

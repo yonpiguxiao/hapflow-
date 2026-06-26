@@ -1,0 +1,11 @@
+{
+  "variant": "hf1",
+  "total": 67,
+  "tp": 42,
+  "tn": 13,
+  "fp": 1,
+  "fn": 11,
+  "errors": 0,
+  "precision": 97.67,
+  "recall": 79.25
+}

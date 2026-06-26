@@ -1,0 +1,18 @@
+{
+  "targetProjectName": "TaintTest",
+  "targetProjectDirectory": "/home/haonan/hdd/Data/OHApps250220/openharmony-tpc/zxing-text-encodingDemo",
+  "logPath": "out/ArkAnalyzer.log",
+  "logLevel": "INFO",
+  "sdks": [
+    {
+      "name": "ohosSdk",
+      "path": "./sdk/default/openharmony/ets",
+      "moduleName": ""
+    },
+    {
+      "name": "hmsSdk",
+      "path": "./sdk/default/hms/ets",
+      "moduleName": ""
+    }
+  ]
+}

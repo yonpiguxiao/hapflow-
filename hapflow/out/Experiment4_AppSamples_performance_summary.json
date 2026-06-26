@@ -1,0 +1,431 @@
+{
+  "total": 165,
+  "success": 165,
+  "failed": 0,
+  "successRate": 100.0,
+  "avgTime": 8.73,
+  "medianTime": 8.02,
+  "minTime": 4.9,
+  "maxTime": 113.82,
+  "totalTime": 1440.03,
+  "within10": 157,
+  "within10Pct": 95.15,
+  "over10": 8,
+  "over100": 1,
+  "avgLoc": 982.42,
+  "medianLoc": 611,
+  "minLoc": 191,
+  "maxLoc": 24188,
+  "avgRssEnd": 1444.98,
+  "medianRssEnd": 1491.82,
+  "minRssEnd": 560.68,
+  "maxRssEnd": 1599.3,
+  "avgRssDelta": 6.14,
+  "medianRssDelta": 12.21,
+  "minRssDelta": -154.02,
+  "maxRssDelta": 117.37,
+  "topTime": [
+    {
+      "project": "../datasets/app_samples/ETSUI/Gallery",
+      "loc": 24188,
+      "files": 118,
+      "flows": 0,
+      "timeSeconds": 113.82,
+      "rssEndMB": 1384.28,
+      "rssDeltaMB": 28.43
+    },
+    {
+      "project": "../datasets/app_samples/Account/AppAccountManager",
+      "loc": 2160,
+      "files": 25,
+      "flows": 0,
+      "timeSeconds": 40.91,
+      "rssEndMB": 560.68,
+      "rssDeltaMB": 117.37
+    },
+    {
+      "project": "../datasets/app_samples/ETSUI/Component",
+      "loc": 7676,
+      "files": 100,
+      "flows": 0,
+      "timeSeconds": 16.3,
+      "rssEndMB": 1318.82,
+      "rssDeltaMB": 15.95
+    },
+    {
+      "project": "../datasets/app_samples/AppSample/Shopping",
+      "loc": 4421,
+      "files": 36,
+      "flows": 0,
+      "timeSeconds": 12.36,
+      "rssEndMB": 844.9,
+      "rssDeltaMB": 108.1
+    },
+    {
+      "project": "../datasets/app_samples/Preset/AirQuality",
+      "loc": 1140,
+      "files": 27,
+      "flows": 4,
+      "timeSeconds": 11.62,
+      "rssEndMB": 1577.62,
+      "rssDeltaMB": 12.84
+    },
+    {
+      "project": "../datasets/app_samples/AppSample/Chat",
+      "loc": 2748,
+      "files": 28,
+      "flows": 0,
+      "timeSeconds": 11.49,
+      "rssEndMB": 736.8,
+      "rssDeltaMB": 97.21
+    },
+    {
+      "project": "../datasets/app_samples/MultiDeviceAppDev/AdaptiveCapabilities",
+      "loc": 2035,
+      "files": 41,
+      "flows": 0,
+      "timeSeconds": 10.16,
+      "rssEndMB": 1430.01,
+      "rssDeltaMB": -135.06
+    },
+    {
+      "project": "../datasets/app_samples/media/JsAudioPlayer",
+      "loc": 572,
+      "files": 13,
+      "flows": 0,
+      "timeSeconds": 10.13,
+      "rssEndMB": 1556.34,
+      "rssDeltaMB": 9.02
+    },
+    {
+      "project": "../datasets/app_samples/Telephony/Contact",
+      "loc": 2212,
+      "files": 24,
+      "flows": 2,
+      "timeSeconds": 9.86,
+      "rssEndMB": 1550.11,
+      "rssDeltaMB": 13.32
+    },
+    {
+      "project": "../datasets/app_samples/Network/Socket",
+      "loc": 1063,
+      "files": 16,
+      "flows": 0,
+      "timeSeconds": 9.85,
+      "rssEndMB": 1478.98,
+      "rssDeltaMB": 12.22
+    }
+  ],
+  "topRss": [
+    {
+      "project": "../datasets/app_samples/ability/ServiceExtAbility",
+      "loc": 1094,
+      "files": 28,
+      "flows": 0,
+      "timeSeconds": 5.47,
+      "rssEndMB": 1599.3,
+      "rssDeltaMB": 12.22
+    },
+    {
+      "project": "../datasets/app_samples/device/DeviceManager",
+      "loc": 626,
+      "files": 15,
+      "flows": 0,
+      "timeSeconds": 7.46,
+      "rssEndMB": 1591.27,
+      "rssDeltaMB": 12.23
+    },
+    {
+      "project": "../datasets/app_samples/ability/ServiceAbility",
+      "loc": 591,
+      "files": 16,
+      "flows": 0,
+      "timeSeconds": 5.41,
+      "rssEndMB": 1587.07,
+      "rssDeltaMB": 12.2
+    },
+    {
+      "project": "../datasets/app_samples/Telephony/Observer",
+      "loc": 1373,
+      "files": 18,
+      "flows": 0,
+      "timeSeconds": 8.3,
+      "rssEndMB": 1587.03,
+      "rssDeltaMB": 12.52
+    },
+    {
+      "project": "../datasets/app_samples/media/MultiMedia",
+      "loc": 1979,
+      "files": 31,
+      "flows": 1,
+      "timeSeconds": 6.83,
+      "rssEndMB": 1581.66,
+      "rssDeltaMB": 12.2
+    },
+    {
+      "project": "../datasets/app_samples/UI/JsAnimation",
+      "loc": 292,
+      "files": 12,
+      "flows": 0,
+      "timeSeconds": 9.63,
+      "rssEndMB": 1579.46,
+      "rssDeltaMB": 15.07
+    },
+    {
+      "project": "../datasets/app_samples/device/Browser",
+      "loc": 938,
+      "files": 19,
+      "flows": 0,
+      "timeSeconds": 8.02,
+      "rssEndMB": 1579.04,
+      "rssDeltaMB": 12.2
+    },
+    {
+      "project": "../datasets/app_samples/Preset/AirQuality",
+      "loc": 1140,
+      "files": 27,
+      "flows": 4,
+      "timeSeconds": 11.62,
+      "rssEndMB": 1577.62,
+      "rssDeltaMB": 12.84
+    },
+    {
+      "project": "../datasets/app_samples/UI/Stack",
+      "loc": 191,
+      "files": 11,
+      "flows": 0,
+      "timeSeconds": 6.31,
+      "rssEndMB": 1577.62,
+      "rssDeltaMB": 15.07
+    },
+    {
+      "project": "../datasets/app_samples/ability/MissionManager",
+      "loc": 680,
+      "files": 19,
+      "flows": 0,
+      "timeSeconds": 5.72,
+      "rssEndMB": 1574.87,
+      "rssDeltaMB": 12.25
+    }
+  ],
+  "smallMediumLarge": [
+    {
+      "project": "../datasets/app_samples/UI/Stack",
+      "loc": 191,
+      "files": 11,
+      "flows": 0,
+      "timeSeconds": 6.31,
+      "rssEndMB": 1577.62,
+      "rssDeltaMB": 15.07
+    },
+    {
+      "project": "../datasets/app_samples/Native/NativeAPI",
+      "loc": 611,
+      "files": 15,
+      "flows": 1,
+      "timeSeconds": 7.56,
+      "rssEndMB": 1454.53,
+      "rssDeltaMB": 10.28
+    },
+    {
+      "project": "../datasets/app_samples/ETSUI/Gallery",
+      "loc": 24188,
+      "files": 118,
+      "flows": 0,
+      "timeSeconds": 113.82,
+      "rssEndMB": 1384.28,
+      "rssDeltaMB": 28.43
+    }
+  ],
+  "categories": [
+    {
+      "category": "Account",
+      "projects": 2,
+      "avgTime": 24.8,
+      "maxTime": 40.91,
+      "avgLoc": 1376.5
+    },
+    {
+      "category": "AppSample",
+      "projects": 2,
+      "avgTime": 11.93,
+      "maxTime": 12.36,
+      "avgLoc": 3584.5
+    },
+    {
+      "category": "Basic",
+      "projects": 2,
+      "avgTime": 8.23,
+      "maxTime": 8.46,
+      "avgLoc": 644.5
+    },
+    {
+      "category": "Communication",
+      "projects": 2,
+      "avgTime": 7.02,
+      "maxTime": 7.25,
+      "avgLoc": 895.5
+    },
+    {
+      "category": "CompleteApps",
+      "projects": 2,
+      "avgTime": 6.96,
+      "maxTime": 7.13,
+      "avgLoc": 2054.5
+    },
+    {
+      "category": "DFX",
+      "projects": 4,
+      "avgTime": 7.71,
+      "maxTime": 8.42,
+      "avgLoc": 609.75
+    },
+    {
+      "category": "ETSUI",
+      "projects": 21,
+      "avgTime": 13.72,
+      "maxTime": 113.82,
+      "avgLoc": 2202.48
+    },
+    {
+      "category": "EngineeringCapability",
+      "projects": 1,
+      "avgTime": 9.08,
+      "maxTime": 9.08,
+      "avgLoc": 1089
+    },
+    {
+      "category": "FileManager",
+      "projects": 1,
+      "avgTime": 8.02,
+      "maxTime": 8.02,
+      "avgLoc": 407
+    },
+    {
+      "category": "Graphics",
+      "projects": 2,
+      "avgTime": 7.87,
+      "maxTime": 7.96,
+      "avgLoc": 604.5
+    },
+    {
+      "category": "MultiDeviceAppDev",
+      "projects": 2,
+      "avgTime": 9.53,
+      "maxTime": 10.16,
+      "avgLoc": 1493.5
+    },
+    {
+      "category": "Native",
+      "projects": 1,
+      "avgTime": 7.56,
+      "maxTime": 7.56,
+      "avgLoc": 611
+    },
+    {
+      "category": "Network",
+      "projects": 4,
+      "avgTime": 8.81,
+      "maxTime": 9.85,
+      "avgLoc": 874.5
+    },
+    {
+      "category": "Notification",
+      "projects": 4,
+      "avgTime": 8.43,
+      "maxTime": 8.79,
+      "avgLoc": 561.75
+    },
+    {
+      "category": "PackageManagement",
+      "projects": 1,
+      "avgTime": 8.13,
+      "maxTime": 8.13,
+      "avgLoc": 678
+    },
+    {
+      "category": "Preset",
+      "projects": 5,
+      "avgTime": 9.02,
+      "maxTime": 11.62,
+      "avgLoc": 936.8
+    },
+    {
+      "category": "ResourcesSchedule",
+      "projects": 2,
+      "avgTime": 7.31,
+      "maxTime": 8.29,
+      "avgLoc": 967.5
+    },
+    {
+      "category": "Safety",
+      "projects": 2,
+      "avgTime": 8.27,
+      "maxTime": 8.36,
+      "avgLoc": 770
+    },
+    {
+      "category": "Telephony",
+      "projects": 7,
+      "avgTime": 8.43,
+      "maxTime": 9.86,
+      "avgLoc": 1114
+    },
+    {
+      "category": "UI",
+      "projects": 38,
+      "avgTime": 7.9,
+      "maxTime": 9.63,
+      "avgLoc": 409.42
+    },
+    {
+      "category": "Util",
+      "projects": 8,
+      "avgTime": 6.42,
+      "maxTime": 7.87,
+      "avgLoc": 531.75
+    },
+    {
+      "category": "ability",
+      "projects": 13,
+      "avgTime": 6.41,
+      "maxTime": 7.95,
+      "avgLoc": 1013.08
+    },
+    {
+      "category": "common",
+      "projects": 11,
+      "avgTime": 7.35,
+      "maxTime": 9.57,
+      "avgLoc": 581.55
+    },
+    {
+      "category": "data",
+      "projects": 8,
+      "avgTime": 7.66,
+      "maxTime": 9.13,
+      "avgLoc": 1141.12
+    },
+    {
+      "category": "device",
+      "projects": 9,
+      "avgTime": 7.12,
+      "maxTime": 8.15,
+      "avgLoc": 762
+    },
+    {
+      "category": "media",
+      "projects": 10,
+      "avgTime": 8.44,
+      "maxTime": 10.13,
+      "avgLoc": 1194.6
+    },
+    {
+      "category": "thread",
+      "projects": 1,
+      "avgTime": 6.17,
+      "maxTime": 6.17,
+      "avgLoc": 302
+    }
+  ]
+}
